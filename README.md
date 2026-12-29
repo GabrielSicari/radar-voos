@@ -4,6 +4,8 @@
 
 Quais voos domésticos vão chegar com 30 minutos ou mais de atraso? O modelo responde **3 horas antes da partida**, a tempo de avisar passageiros e remanejar conexões. Os dados são os registros de voos da ANAC, de janeiro de 2023 a outubro de 2026.
 
+**Comece pelo notebook:** [`radar_voos.ipynb`](radar_voos.ipynb) conta o projeto etapa por etapa, com gráficos e hipóteses.
+
 ## Resultado em 2026, ano que o modelo não viu
 
 Avisar sobre os 10% de voos com maior risco alcança **29% de todos os atrasos**.

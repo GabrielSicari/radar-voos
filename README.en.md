@@ -4,6 +4,8 @@
 
 Which domestic flights in Brazil will arrive 30 minutes late or more? The model answers **3 hours before departure**, in time to warn passengers and rearrange connections. The data comes from flight records published by ANAC, the Brazilian civil aviation agency, from January 2023 to October 2026.
 
+**Start with the notebook:** [`radar_voos.ipynb`](radar_voos.ipynb) tells the project step by step, with charts and hypotheses (in Portuguese).
+
 ## Results in 2026, a year the model never saw
 
 Flagging the 10% of flights with the highest risk catches **29% of all delays**.
